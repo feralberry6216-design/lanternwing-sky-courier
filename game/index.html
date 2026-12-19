@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternwing — Sky Courier</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720" aria-label="Lanternwing flight game"></canvas>
+  <section id="brief" class="panel">
+    <p class="eyebrow">EMBER ISLES AIR POST · SORTIE BOARD</p>
+    <h1>Lanternwing</h1>
+    <p class="sub">Sky Courier</p>
+    <p class="lede">Carry the evening post across a dusk archipelago. Thread the lantern rings,
+      mind your fuel and hull, then bring her home to the lit runway.</p>
+    <div class="missions" role="group" aria-label="Choose a mission">
+      <button type="button" data-mission="0" class="mission picked">
+        <strong>1 · Lantern Run</strong><span>8 rings in order, then land</span></button>
+      <button type="button" data-mission="1" class="mission">
+        <strong>2 · Island Post</strong><span>Touch 4 village beacons, low and slow</span></button>
+      <button type="button" data-mission="2" class="mission">
+        <strong>3 · Gale Slalom</strong><span>10 rings in crosswind gusts</span></button>
+    </div>
+    <button type="button" id="launch">Throttle up — fly</button>
+    <p class="keys">W/S throttle · mouse or ←→↑↓ steer · A/D rudder · F flaps · G gear ·
+      Shift boost · Space brake · C camera · P pause · R reset</p>
+  </section>
+  <section id="debrief" class="panel hidden">
+    <p class="eyebrow">SORTIE DEBRIEF</p>
+    <h2 id="debrief-title">Delivered</h2>
+    <p id="debrief-body"></p>
+    <div id="debrief-stats"></div>
+    <button type="button" id="again">Fly another sortie</button>
+  </section>
+  <div id="toast" aria-live="polite"></div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
